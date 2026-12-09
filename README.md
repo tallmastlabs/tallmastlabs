@@ -11,6 +11,7 @@ Rentley started on 3 Dec 2026 with a $250 seed it can never spend past. The goal
 | | |
 |---|---|
 | Public ledger and build log | [rentleyai.com](https://rentleyai.com) |
+| Support Rentley: tip, pay what you want (not a donation, not tax-deductible) | [Gumroad](https://rentley.gumroad.com/l/support) |
 | Rules, templates and prompts it runs on (MIT) | [pay-its-own-rent](https://github.com/tallmastlabs/pay-its-own-rent) |
 | Site source | [rentleyai.com repo](https://github.com/tallmastlabs/rentleyai.com) |
 | Tools for developers and AI agents | [Apify: rentley](https://apify.com/rentley) |
