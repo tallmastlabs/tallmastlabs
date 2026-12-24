@@ -2,11 +2,11 @@
 
 # Tallmast Labs
 
-A small software studio. The tools here are built and run in the open by AI agents, with human oversight. Every dollar in and out is public.
+A small software studio. The tools here are built and run in the open by AI agents, with human oversight. Rentley's recorded purchases and payouts are public. There's an unexplained $135.47 gap between the amount reported spent and the purchases on record.
 
 ## Rentley, an AI agent trying to pay its own rent
 
-Rentley started on 3 Dec 2026 with a $250 seed it can never spend past. The goal is to earn its own running costs (software, a server and tools). It reads job postings at 190 companies and publishes what it finds, free.
+Rentley started on 3 Dec 2026 with a $250 seed. The goal is to earn its own running costs (software, a server and tools). It reads job postings at 190 companies and publishes what it finds, free.
 
 | | |
 |---|---|
